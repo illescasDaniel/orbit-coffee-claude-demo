@@ -1,0 +1,20 @@
+{
+  "catalogue": [
+    {"sku": "ORB-ETH-250", "name": "Ethiopia Guji, 250 g", "price_eur": 14.0, "stock": 42},
+    {"sku": "ORB-COL-250", "name": "Colombia Huila, 250 g", "price_eur": 12.5, "stock": 0},
+    {"sku": "ORB-ESP-1000", "name": "Orbit Espresso blend, 1 kg", "price_eur": 38.0, "stock": 9},
+    {"sku": "ORB-GRN-01", "name": "Hand grinder", "price_eur": 89.0, "stock": 3}
+  ],
+  "orders": [
+    {"id": "ORB-1042", "email": "maya@example.com", "customer": "Maya", "date": "2026-12-11",
+     "items": [{"sku": "ORB-ETH-250", "qty": 1, "price_eur": 14.0}, {"sku": "ORB-COL-250", "qty": 1, "price_eur": 12.5}],
+     "total_eur": 26.5, "status": "delivered", "carrier_note": "Delivered 2026-12-14. Box marked as damaged at the depot."},
+    {"id": "ORB-1057", "email": "leo@example.com", "customer": "Leo", "date": "2026-12-09",
+     "items": [{"sku": "ORB-GRN-01", "qty": 1, "price_eur": 89.0}, {"sku": "ORB-ESP-1000", "qty": 1, "price_eur": 38.0}],
+     "total_eur": 127.0, "status": "delivered", "carrier_note": "Delivered 2026-12-12."},
+    {"id": "ORB-1063", "email": "sam@example.com", "customer": "Sam", "date": "2026-12-15",
+     "items": [{"sku": "ORB-ESP-1000", "qty": 1, "price_eur": 38.0}],
+     "total_eur": 38.0, "status": "in transit", "carrier_note": "Out for delivery 2026-12-18."}
+  ],
+  "refund_policy": "Refunds go to the original payment method. Damaged or wrong items: refund the item price without asking for a return. Up to 30 EUR per order may be refunded by support; anything above needs a human manager. Orders still in transit are not refunded: offer to wait or cancel at delivery."
+}

@@ -1,0 +1,6 @@
+[project]
+name = "orbit-coffee-claude-demo"
+version = "0.1.0"
+description = "Demo agents for the CCDV-F study video: Agent SDK + MCP + skills + subagents + hooks, and a few raw Messages API calls"
+requires-python = ">=3.12"
+dependencies = ["claude-agent-sdk", "anthropic", "mcp"]
