@@ -8,6 +8,8 @@ It is the code from the video **"Pass the Claude Certified Developer Exam (CCDV-
 (<https://youtu.be/q98hUmGIWTY>) on [@daniel-ir-eu](https://www.youtube.com/@daniel-ir-eu), where every run was
 recorded live on 18 and 19 December 2026.
 
+Written version, with every rule in one place: [How to Pass the Claude Certified Developer Exam (CCDV-F)](https://www.daniel-ir.eu/blog/pass-the-claude-certified-developer-exam).
+
 Not an official Anthropic course, and there are no real exam questions here. The shop and its customers are made up.
 
 ## What it shows
